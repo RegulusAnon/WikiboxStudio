@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>WikiBox Studio</title>
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/app.css">
+<script>try{var t=JSON.parse(localStorage.getItem('wbs.theme')||'"auto"');document.documentElement.dataset.theme=t==='dark'||(t==='auto'&&matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light'}catch(e){}</script>
+</head>
+<body data-view="edit">
+<header class="topbar">
+  <button id="bMenu" class="icon-btn only-m" data-i18n-title="ui.types">☰</button>
+  <div class="brand"><img src="img/icon.svg" alt="" width="26" height="26"><span>WikiBox <b>Studio</b></span></div>
+  <input id="docTitle" class="doc-title" data-i18n-title="ui.doc_title" autocomplete="off">
+  <div class="tb">
+    <button id="bNew" class="btn" data-i18n-title="ui.new_t"><span aria-hidden="true">＋</span><span class="tl" data-i18n="ui.new"></span></button>
+    <button id="bEx" class="btn" data-i18n-title="ui.examples_t"><span aria-hidden="true">★</span><span class="tl" data-i18n="ui.examples"></span></button>
+    <button id="bDocs" class="btn" data-i18n-title="ui.docs_t"><span aria-hidden="true">🗂</span><span class="tl" data-i18n="ui.docs"></span></button>
+    <span class="tb-sep"></span>
+    <button id="bUndo" class="icon-btn" data-i18n-title="ui.undo">↶</button>
+    <button id="bRedo" class="icon-btn" data-i18n-title="ui.redo">↷</button>
+    <span class="tb-sep"></span>
+    <button id="bImport" class="btn" data-i18n-title="ui.import_t"><span aria-hidden="true">⬆</span><span class="tl" data-i18n="ui.import"></span></button>
+    <button id="bExport" class="btn primary" data-i18n-title="ui.export_t"><span aria-hidden="true">⬇</span><span class="tl" data-i18n="ui.export"></span></button>
+    <button id="bShare" class="icon-btn" data-i18n-title="ui.share">🔗</button>
+    <span class="tb-sep"></span>
+    <button id="bTheme" class="icon-btn" data-i18n-title="ui.theme">🌓</button>
+    <button id="bHelp" class="icon-btn" data-i18n-title="ui.help">?</button>
+    <select id="lang" class="lang" data-i18n-title="ui.language"></select>
+  </div>
+</header>
+<nav id="side" class="side" aria-label="WikiBox"></nav>
+<main class="work">
+  <section class="pane-ed" aria-labelledby="typeTitle">
+    <div class="ed-head">
+      <div><h1 id="typeTitle"></h1><p id="typeDesc" class="muted"></p></div>
+      <input id="fsearch" class="inp search" type="search" data-i18n-ph="ui.filter" data-i18n-title="ui.filter">
+    </div>
+    <div id="editor" class="editor"></div>
+  </section>
+  <section class="pane-pv" data-i18n-title="ui.preview">
+    <div class="pv-bar">
+      <div class="seg" role="group">
+        <button data-mode="box" data-i18n="ui.m_box"></button>
+        <button data-mode="article" data-i18n="ui.m_article"></button>
+        <button data-mode="mobile" data-i18n="ui.m_mobile"></button>
+      </div>
+      <div class="zoom"><button id="zOut" class="icon-btn sm" data-i18n-title="ui.zoom_out">−</button><button id="zoomV" class="btn sm ghost" data-i18n-title="ui.zoom_reset">100%</button><button id="zIn" class="icon-btn sm" data-i18n-title="ui.zoom_in">+</button></div>
+      <button id="bQuickPng" class="btn sm" data-i18n-title="ex.png"><span aria-hidden="true">🖼</span> PNG</button>
+    </div>
+    <div id="preview" class="preview"></div>
+    <p class="pv-tip muted" data-i18n="ui.tip_click"></p>
+  </section>
+</main>
+<nav class="mtabs only-m"><button data-view="edit" aria-pressed="true" data-i18n="ui.editor"></button><button data-view="preview" data-i18n="ui.preview"></button></nav>
+<footer class="foot"><span>WikiBox Studio 1.2.3</span><span>Powered by Pantheon Team</span></footer>
+<noscript><p style="padding:2em">JavaScript is required.</p></noscript>
+<script src="vendor/flags.js"></script>
+<script src="vendor/world.js"></script>
+<script src="vendor/html2canvas.min.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/core.js"></script>
+<script src="js/render.js"></script>
+<script src="js/page.js"></script>
+<script src="js/schema.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/picker.js"></script>
+<script src="js/logo.js"></script>
+<script src="js/flagpick.js"></script>
+<script src="js/items.js"></script>
+<script src="js/types/person.js"></script>
+<script src="js/types/nation.js"></script>
+<script src="js/types/election.js"></script>
+<script src="js/types/party.js"></script>
+<script src="js/types/alliance.js"></script>
+<script src="js/types/organization.js"></script>
+<script src="js/types/military.js"></script>
+<script src="js/types/company.js"></script>
+<script src="js/types/company-ex.js"></script>
+<script src="js/types/conflict.js"></script>
+<script src="js/types/conflict-ex.js"></script>
+<script src="js/store.js"></script>
+<script src="js/editor.js"></script>
+<script src="js/export.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

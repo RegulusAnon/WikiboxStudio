@@ -1,0 +1,16 @@
+{
+  "name": "wikibox-studio-desktop",
+  "private": true,
+  "version": "1.2.3",
+  "description": "WikiBox Studio — desktop version (Tauri 2)",
+  "scripts": {
+    "tauri": "tauri",
+    "dev": "tauri dev",
+    "build": "tauri build",
+    "build:exe": "tauri build --bundles nsis",
+    "icons": "tauri icon app-icon.png"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.0.0"
+  }
+}

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WikiBox Studio</title>
+<link rel="icon" href="pt-BR/img/icon.svg" type="image/svg+xml">
+<script>
+(function () {
+  var L = ['pt-BR', 'en', 'es', 'fr', 'ru', 'ar'];
+  if (/[?#&]choose/.test(location.href)) return;
+  var pick = null;
+  try { pick = JSON.parse(localStorage.getItem('wbs.lang') || 'null'); } catch (e) {}
+  if (L.indexOf(pick) < 0) {
+    var nav = (navigator.languages || [navigator.language || 'en']);
+    for (var i = 0; i < nav.length && !pick; i++) {
+      var n = String(nav[i]).toLowerCase();
+      if (n.indexOf('pt') === 0) pick = 'pt-BR';
+      else if (L.indexOf(n.slice(0, 2)) > -1) pick = n.slice(0, 2);
+    }
+  }
+  location.replace((pick || 'en') + '/index.html' + location.search);
+})();
+</script>
+<style>
+body{margin:0;min-height:100vh;display:grid;place-items:center;font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans Arabic",sans-serif;background:#f4f5f7;color:#1d2129}
+@media (prefers-color-scheme:dark){body{background:#0f1216;color:#e6e9ee}a{background:#171b21!important;border-color:#2a313b!important;color:#e6e9ee!important}}
+main{text-align:center;padding:24px}
+h1{display:flex;gap:12px;align-items:center;justify-content:center;font-size:28px;margin:0 0 6px}
+p{margin:0 0 24px;color:#69707c}
+nav{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;max-width:560px;margin:auto}
+a{display:block;padding:14px;border:1px solid #dfe2e7;border-radius:12px;background:#fff;color:#1d2129;text-decoration:none;font-weight:600}
+a:hover{border-color:#3460d1}
+small{display:block;color:#69707c;font-weight:normal}
+</style>
+</head>
+<body>
+<main>
+  <h1><img src="pt-BR/img/icon.svg" alt="" width="40" height="40">WikiBox Studio</h1>
+  <p>Escolha o idioma · Choose your language</p>
+  <nav>
+    <a href="pt-BR/index.html">Português<small>Brasil</small></a>
+    <a href="en/index.html">English<small>English</small></a>
+    <a href="es/index.html">Español<small>Spanish</small></a>
+    <a href="fr/index.html">Français<small>French</small></a>
+    <a href="ru/index.html">Русский<small>Russian</small></a>
+    <a href="ar/index.html" dir="rtl">العربية<small>Arabic</small></a>
+  </nav>
+</main>
+</body>
+</html>
