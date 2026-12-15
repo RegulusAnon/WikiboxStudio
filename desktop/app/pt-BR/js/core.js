@@ -62,7 +62,7 @@
     const c = s.lastIndexOf(','), d = s.lastIndexOf('.');
     if (c > -1 && d > -1) s = c > d ? s.replace(/\./g, '').replace(',', '.') : s.replace(/,/g, '');
     else if (c > -1) s = /,\d{3}$/.test(s) && (s.match(/,/g).length > 1 || s.length > 5) ? s.replace(/,/g, '') : s.replace(',', '.');
-    else if (d > -1 && (s.match(/\./g).length > 1 || /^\d{1,3}\.\d{3}$/.test(s))) s = s.replace(/\./g, '');
+    else if (d > -1 && (s.match(/\./g).length > 1 || /^[1-9]\d{0,2}\.\d{3}$/.test(s))) s = s.replace(/\./g, '');
     return parseFloat(s);
   };
   W.fmt = function (n, dec) {
@@ -280,6 +280,8 @@
       return `\u0001R${ph.push(W._cites.handle(a, b, c, d, e, f)) - 1}\u0002`;
     });
     let s = W.esc(src).replace(/&#39;/g, "'");
+    // Restore only a paired span with a literal hex color; all other attributes remain escaped.
+    s = s.replace(/&lt;span style=&quot;color:(#[0-9a-f]{6})&quot;&gt;([^&<>]*?)&lt;\/span&gt;/gi, '<span style="color:$1">$2</span>');
     s = s.replace(/&lt;(\/?)(br|small|sup|sub|s|u|b|i|big|code)\s*\/?&gt;/gi, '<$1$2>');
     s = s.replace(/&lt;ref[^&]*?&gt;(.*?)&lt;\/ref&gt;/gi, '<sup class="wb-ref">[*]</sup>');
     const out = []; let list = null;
@@ -326,6 +328,7 @@
   W.markupMD = function (src) {
     if (W.blank(src)) return '';
     let s = String(src);
+    s = s.replace(/<span style="color:#[0-9a-f]{6}">([^<>]*?)<\/span>/gi, '$1');
     s = s.replace(/<br\s*\/?>/gi, '\n').replace(/<\/?(small|big|s|u|code|sup|sub)>/gi, '');
     s = s.replace(/<ref[^>]*\/>/gi, '').replace(/<ref[^>]*>.*?<\/ref>/gi, '');
     s = s.replace(/\[\[(?:File|Image|Arquivo|Imagem|Archivo|Fichier|Файл|ملف):[^\]]*\]\]/gi, '');
