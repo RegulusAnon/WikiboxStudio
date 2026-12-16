@@ -2,7 +2,7 @@
 
 [English](README.md) · [Português](README.pt-BR.md) · [Español](README.es.md) · [Français](README.fr.md) · [Русский](README.ru.md) · [العربية](README.ar.md)
 
-All-in-one editor for Wikipedia-style infoboxes (wikiboxes) — 9 box types, a full MediaWiki page simulator, ~1100 flags, logo maker and article generator. Works offline, online and as a Windows app, in 6 languages.
+All-in-one editor for Wikipedia-style infoboxes (wikiboxes) — 14 box types, a full MediaWiki page simulator, ~1100 flags, logo maker and article generator. Works offline, online and as a Windows app, in 6 languages.
 
 ## 🌐 Use it online
 
@@ -20,11 +20,13 @@ No installation — open it in your browser:
 
 ## ⬇️ Download
 
-- **Windows (installer):** [WikiBox-Studio_1.2.3_x64-setup.exe](https://github.com/RegulusAnon/WikiboxStudio/raw/main/desktop/windows/WikiBox-Studio_1.2.3_x64-setup.exe)
-- **Windows (portable, no installation):** [desktop/windows/portable](https://github.com/RegulusAnon/WikiboxStudio/tree/main/desktop/windows/portable) — keep `WikiBox-Studio.exe` and `WebView2Loader.dll` together
+- **Windows 1.2.3 (installer):** [WikiBox-Studio_1.2.3_x64-setup.exe](https://github.com/RegulusAnon/WikiboxStudio/raw/main/desktop/windows/WikiBox-Studio_1.2.3_x64-setup.exe)
+- **Windows 1.2.3 (portable, no installation):** [desktop/windows/portable](https://github.com/RegulusAnon/WikiboxStudio/tree/main/desktop/windows/portable) — keep `WikiBox-Studio.exe` and `WebView2Loader.dll` together
 - **Offline version (any system):** [download the repository as ZIP](https://github.com/RegulusAnon/WikiboxStudio/archive/refs/heads/main.zip), open `offline/` and double-click `index.html` (or `offline/<language>/index.html`)
 
 ## 🧩 Box types
+
+**[v1.3.0](RELEASE-1.3.0.md)** · Parliament · Events (historical, ongoing, upcoming) · Languages · Scientific theories · Equipment
 
 - 👤 **Person** — biography, officeholder, royalty, with modules (military, science, music, writing, religion, sport, crime)
 - 🏛️ **Nation** — countries and former states, predecessors/successors with flags

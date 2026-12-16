@@ -45,8 +45,8 @@
 .wp-coords{float:inline-end;font-size:85%;margin-top:-4px;margin-inline-start:12px}
 .wp-tag{font-size:13px;color:var(--wp-muted);margin:4px 0 10px}
 .wp-hat{font-style:italic;padding-inline-start:1.6em;margin-bottom:.5em}
-.wp-box{float:inline-end;clear:inline-end;margin:0 0 1em;margin-inline-start:1.4em;max-width:100%}
-.wp-box .wbx{font-size:14px}
+.wp-box{float:inline-end;clear:inline-end;margin:.44em 0;margin-inline-start:.88em;max-width:100%}
+.wp-v10 .wp-box .wbx,.wp-mono .wp-box .wbx{font-size:12.32px}
 .wp-body p{margin:.5em 0}
 .wp-body h2{font-family:"Linux Libertine","Georgia","Times",serif;font-weight:normal;font-size:1.5em;line-height:1.375;border-bottom:1px solid var(--wp-bd);margin:1em 0 .25em;padding:0;display:flex;align-items:baseline;gap:10px}
 .wp-body h3{font-size:1.2em;font-weight:bold;margin:.3em 0 0;padding-top:.5em;display:flex;align-items:baseline;gap:10px}

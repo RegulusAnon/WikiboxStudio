@@ -2,7 +2,7 @@
 
 [English](README.md) · [Português](README.pt-BR.md) · [Español](README.es.md) · [Français](README.fr.md) · [Русский](README.ru.md) · [العربية](README.ar.md)
 
-Editor todo en uno de fichas al estilo de Wikipedia (wikiboxes) — 9 tipos de ficha, simulador completo de página MediaWiki, ~1100 banderas, creador de logotipos y generador de artículos. Funciona sin conexión, en línea y como aplicación de Windows, en 6 idiomas.
+Editor todo en uno de fichas al estilo de Wikipedia (wikiboxes) — 14 tipos de ficha, simulador completo de página MediaWiki, ~1100 banderas, creador de logotipos y generador de artículos. Funciona sin conexión, en línea y como aplicación de Windows, en 6 idiomas.
 
 ## 🌐 Úsalo en línea
 
@@ -20,11 +20,13 @@ Sin instalar nada — ábrelo en el navegador:
 
 ## ⬇️ Descargas
 
-- **Windows (instalador):** [WikiBox-Studio_1.2.3_x64-setup.exe](https://github.com/RegulusAnon/WikiboxStudio/raw/main/desktop/windows/WikiBox-Studio_1.2.3_x64-setup.exe)
-- **Windows (portátil, sin instalar):** [desktop/windows/portable](https://github.com/RegulusAnon/WikiboxStudio/tree/main/desktop/windows/portable) — mantén juntos `WikiBox-Studio.exe` y `WebView2Loader.dll`
+- **Windows 1.2.3 (instalador):** [WikiBox-Studio_1.2.3_x64-setup.exe](https://github.com/RegulusAnon/WikiboxStudio/raw/main/desktop/windows/WikiBox-Studio_1.2.3_x64-setup.exe)
+- **Windows 1.2.3 (portátil, sin instalar):** [desktop/windows/portable](https://github.com/RegulusAnon/WikiboxStudio/tree/main/desktop/windows/portable) — mantén juntos `WikiBox-Studio.exe` y `WebView2Loader.dll`
 - **Versión sin conexión (cualquier sistema):** [descarga el repositorio en ZIP](https://github.com/RegulusAnon/WikiboxStudio/archive/refs/heads/main.zip), abre `offline/` y haz doble clic en `index.html` (o `offline/<idioma>/index.html`)
 
 ## 🧩 Tipos de ficha
+
+**[v1.3.0](RELEASE-1.3.0.md)** · Parlamento · Eventos (históricos, en curso y futuros) · Idiomas · Teorías científicas · Equipos
 
 - 👤 **Persona** — biografía, cargo público, realeza, con módulos (militar, ciencia, música, literatura, religión, deporte, crimen)
 - 🏛️ **Nación** — países y Estados desaparecidos, predecesores/sucesores con banderas

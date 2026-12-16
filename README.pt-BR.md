@@ -2,7 +2,7 @@
 
 [English](README.md) · [Português](README.pt-BR.md) · [Español](README.es.md) · [Français](README.fr.md) · [Русский](README.ru.md) · [العربية](README.ar.md)
 
-Editor tudo-em-um de infoboxes no estilo da Wikipédia (wikiboxes) — 9 tipos de caixa, simulador completo de página MediaWiki, ~1100 bandeiras, criador de logotipos e gerador de artigo. Funciona offline, online e como aplicativo Windows, em 6 idiomas.
+Editor tudo-em-um de infoboxes no estilo da Wikipédia (wikiboxes) — 14 tipos de caixa, simulador completo de página MediaWiki, ~1100 bandeiras, criador de logotipos e gerador de artigo. Funciona offline, online e como aplicativo Windows, em 6 idiomas.
 
 ## 🌐 Use online
 
@@ -20,11 +20,13 @@ Sem instalar nada — abra no navegador:
 
 ## ⬇️ Download
 
-- **Windows (instalador):** [WikiBox-Studio_1.2.3_x64-setup.exe](https://github.com/RegulusAnon/WikiboxStudio/raw/main/desktop/windows/WikiBox-Studio_1.2.3_x64-setup.exe)
-- **Windows (portátil, sem instalar):** [desktop/windows/portable](https://github.com/RegulusAnon/WikiboxStudio/tree/main/desktop/windows/portable) — mantenha `WikiBox-Studio.exe` e `WebView2Loader.dll` juntos
+- **Windows 1.2.3 (instalador):** [WikiBox-Studio_1.2.3_x64-setup.exe](https://github.com/RegulusAnon/WikiboxStudio/raw/main/desktop/windows/WikiBox-Studio_1.2.3_x64-setup.exe)
+- **Windows 1.2.3 (portátil, sem instalar):** [desktop/windows/portable](https://github.com/RegulusAnon/WikiboxStudio/tree/main/desktop/windows/portable) — mantenha `WikiBox-Studio.exe` e `WebView2Loader.dll` juntos
 - **Versão offline (qualquer sistema):** [baixe o repositório em ZIP](https://github.com/RegulusAnon/WikiboxStudio/archive/refs/heads/main.zip), abra `offline/` e dê dois cliques em `index.html` (ou `offline/<idioma>/index.html`)
 
 ## 🧩 Tipos de caixa
+
+**[v1.3.0](RELEASE-1.3.0.md)** · Parlamento · Eventos (históricos, em andamento e futuros) · Idiomas · Teorias científicas · Equipamentos
 
 - 👤 **Pessoa** — biografia, ocupante de cargo, realeza, com módulos (militar, ciência, música, literatura, religião, esporte, crime)
 - 🏛️ **Nação** — países e Estados extintos, antecessores/sucessores com bandeiras

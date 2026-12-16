@@ -7,15 +7,21 @@
   /* ---------- CSS da caixa (o mesmo na prévia, no PNG e no HTML exportado) ---------- */
   W.BOX_CSS = `
 .wbx{--w:22em;--hbg:#eaecf0;--hfg:#202122;--tbg:transparent;--tfg:#202122;--bg:#f8f9fa;--bd:#a2a9b1;--fg:#202122;--ln:#3366cc;--lw:auto;
- box-sizing:border-box;width:var(--w);max-width:100%;color:var(--fg);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Lato,"Helvetica Neue",Helvetica,Arial,"Noto Sans Arabic","Noto Naskh Arabic",sans-serif;font-size:14px;line-height:1.5}
-.wbx.dark{--bg:#202122;--bd:#54595d;--fg:#eaecf0;--ln:#88a3e8;--hbg:#36393d;--hfg:#eaecf0;--tfg:#eaecf0}
+ box-sizing:border-box;width:var(--w);max-width:100%;color:var(--fg);font-family:Arial,Helvetica,sans-serif;font-size:14.08px;line-height:1.5}
+.wbx-conflict,.wbx-military{--tbg:#b0c4de;--w:22em}
+.wbx-conflict .wbx-title,.wbx-military .wbx-title{font-size:110%}
+.wbx-nation{--w:23em}
+.wbx-election{--w:25em}
+.wbx-person{--hbg:#e6e6fa}
+.wbx-parliament .wbx-svg{display:block;max-width:100%;height:auto;margin:auto}
+.wbx.dark{--bg:#202122;--bd:#54595d;--fg:#eaecf0;--ln:#88a3e8;--hbg:#36393d;--hfg:#eaecf0;--tbg:transparent;--tfg:#eaecf0}
 .wbx *{box-sizing:border-box}
-.wbx-t{width:100%;border:1px solid var(--bd);background:var(--bg);border-spacing:3px;padding:.2em;font-size:88%;line-height:1.5em;color:var(--fg);border-collapse:separate;border-radius:var(--rad,0);box-shadow:var(--shadow,none)}
-.wbx-t th,.wbx-t td{vertical-align:top;padding:.2em .25em;text-align:start;overflow-wrap:break-word}
-.wbx-title{font-size:125%;font-weight:bold;text-align:center!important;padding:.25em .4em!important;background:var(--tbg);color:var(--tfg);line-height:1.25em}
+.wbx-t{width:100%;border:1px solid var(--bd);background:var(--bg);border-spacing:3px;padding:.2em;font-size:100%;line-height:1.5em;color:var(--fg);border-collapse:separate;border-radius:var(--rad,0);box-shadow:var(--shadow,none)}
+.wbx-t th,.wbx-t td{vertical-align:top;padding:1px;text-align:start;overflow-wrap:anywhere}
+.wbx-title{font-size:125%;font-weight:bold;text-align:center!important;padding:1px!important;background:var(--tbg);color:var(--tfg);line-height:1.25em}
 .wbx-above{font-size:88%;text-align:center!important;font-weight:normal}
 .wbx-hdr{text-align:center!important;background:var(--hbg);color:var(--hfg);font-weight:bold}
-.wbx-lbl{font-weight:bold;width:var(--lw);padding-inline-end:.6em!important}
+.wbx-lbl{font-weight:bold;width:var(--lw);padding-inline-end:1px!important}
 .wbx-sub .wbx-lbl{font-weight:normal;padding-inline-start:.5em!important}
 .wbx-sub .wbx-lbl:before{content:"•\\00a0";font-weight:bold}
 .wbx-img,.wbx-full{text-align:center!important}
@@ -166,7 +172,7 @@
     if (s.labelW) v.push(`--lw:${+s.labelW}%`);
     if (+s.radius) v.push(`--rad:${+s.radius}px`);
     if (s.shadow) v.push('--shadow:0 2px 8px rgba(0,0,0,.25)');
-    if (s.font && +s.font !== 14) v.push(`font-size:${+s.font}px`);
+    if (+s.font > 0) v.push(`font-size:${+s.font}px`);
     return v.join(';');
   }
 
@@ -355,10 +361,10 @@
       }
     });
     seats.sort((x, y) => y.a - x.a || x.R - y.R);
-    const H = width / 2 + 4, cx = width / 2, sc = width / 2 - 6;
+    const H = width / 2 + 10, cx = width / 2, sc = (width / 2 - 2) / (1 + dot);
     const cols = []; parties.forEach((p, i) => { for (let k = 0; k < Math.round(+p.seats || 0); k++) cols.push(W.safeColor(p.color) || PALETTE[i % PALETTE.length]); });
-    const dots = seats.map((s, i) => `<circle cx="${(cx + sc * s.R * Math.cos(s.a)).toFixed(1)}" cy="${(H - 2 - sc * s.R * Math.sin(s.a)).toFixed(1)}" r="${Math.max(0.8, dot * sc).toFixed(2)}" fill="${cols[i]}"/>`).join('');
-    return `<svg class="wbx-svg" xmlns="http://www.w3.org/2000/svg" width="${width}" height="${H}" viewBox="0 0 ${width} ${H}">${dots}<text x="${cx}" y="${H - 4}" text-anchor="middle" font-size="${Math.round(width / 9)}" font-weight="bold" fill="currentColor">${N}</text></svg>`;
+    const dots = seats.map((s, i) => `<circle cx="${(cx + sc * s.R * Math.cos(s.a)).toFixed(1)}" cy="${(H - 2 - dot * sc - sc * s.R * Math.sin(s.a)).toFixed(1)}" r="${Math.max(0.8, dot * sc).toFixed(2)}" fill="${cols[i]}"/>`).join('');
+    return `<svg class="wbx-svg" xmlns="http://www.w3.org/2000/svg" width="${width}" height="${H}" viewBox="0 0 ${width} ${H}">${dots}<text x="${cx}" y="${H - 4 - dot * sc}" text-anchor="middle" font-size="${Math.round(width / 9)}" font-weight="bold" fill="currentColor">${N}</text></svg>`;
   };
 
   /* ---------- mapa-múndi ---------- */

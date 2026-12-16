@@ -1,0 +1,31 @@
+name: Publish WikiBox Studio 1.3.0
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/release-1.3.0.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  release:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify distributions and package offline edition
+        run: |
+          for lang in en pt-BR fr es ar ru; do
+            for target in github-pages desktop/app; do
+              diff -qr offline/$lang/js $target/$lang/js
+              cmp offline/$lang/index.html $target/$lang/index.html
+            done
+            node --check offline/$lang/js/types/extended.js
+          done
+          zip -qr WikiBox-Studio-1.3.0-offline.zip offline
+      - name: Publish versioned archive
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create v1.3.0 WikiBox-Studio-1.3.0-offline.zip --target "$GITHUB_SHA" --title "WikiBox Studio 1.3.0" --notes-file RELEASE-1.3.0.md

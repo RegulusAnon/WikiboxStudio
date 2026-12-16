@@ -32,7 +32,7 @@
 
     /* ---------- tipos e documentos ---------- */
     buildSide() {
-      $('#side').innerHTML = W.order.map((k) => `<button class="side-it" data-type="${k}" title="${esc(t('td.' + k))}"><span class="side-ic" aria-hidden="true">${W.types[k].icon}</span><span class="side-l">${esc(t('t.' + k))}</span><span class="side-n"></span></button>`).join('');
+      $('#side').innerHTML = W.order.map((k) => `<button class="side-it" data-type="${k}" aria-label="${esc(t('t.' + k))}" title="${esc(t('td.' + k))}"><span class="side-ic" aria-hidden="true">${W.types[k].icon}</span><span class="side-l">${esc(t('t.' + k))}</span><span class="side-n"></span></button>`).join('');
     },
     updateSide() {
       const idx = W.store.index(); const n = {};
@@ -55,7 +55,13 @@
       this.doc = doc;
       W.store.setCurrent(doc.type, doc.id);
       this.hist.reset(JSON.stringify(doc.data));
-      $('#typeTitle').textContent = t('t.' + doc.type);
+      const label = t('t.' + doc.type);
+      const description = t('td.' + doc.type);
+      document.title = 'WikiBox ' + label + ' · Studio';
+      $('.brand b').textContent = label;
+      $('.brand small').textContent = description;
+      $('.brand').title = description;
+      $('#typeTitle').textContent = label;
       $('#typeDesc').textContent = t('td.' + doc.type);
       this.editor.openItems.clear();
       this.editor.render();
