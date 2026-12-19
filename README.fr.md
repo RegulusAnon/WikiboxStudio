@@ -20,15 +20,16 @@ Rien à installer — ouvrez-le dans le navigateur :
 
 ## ⬇️ Téléchargements
 
-- **Windows 1.3.1 (installateur) :** [WikiBox-Studio_1.3.1_x64-setup.exe](https://github.com/RegulusAnon/WikiboxStudio/raw/main/desktop/windows/WikiBox-Studio_1.3.1_x64-setup.exe)
-- **Windows 1.3.1 (portable, sans installation) :** [desktop/windows/portable](https://github.com/RegulusAnon/WikiboxStudio/tree/main/desktop/windows/portable) — gardez `WikiBox-Studio.exe` et `WebView2Loader.dll` ensemble
+- **Windows 1.4.0 (installateur) :** [WikiBox-Studio_1.4.0_x64-setup.exe](https://github.com/RegulusAnon/WikiboxStudio/raw/main/desktop/windows/WikiBox-Studio_1.4.0_x64-setup.exe)
+- **Windows 1.4.0 (portable, sans installation) :** [desktop/windows/portable](https://github.com/RegulusAnon/WikiboxStudio/tree/main/desktop/windows/portable) — gardez `WikiBox-Studio.exe` et `WebView2Loader.dll` ensemble
 - **Version hors ligne (tout système) :** [téléchargez le dépôt en ZIP](https://github.com/RegulusAnon/WikiboxStudio/archive/refs/heads/main.zip), ouvrez `offline/` et double-cliquez sur `index.html` (ou `offline/<langue>/index.html`)
 
 ## 🧩 Types de boîtes
 
-**[v1.3.1](RELEASE-1.3.1.md)** · **[v1.3.0](RELEASE-1.3.0.md)** · Parlement · Événements (passés, en cours et à venir) · Langues · Théories scientifiques · Équipements
+**[v1.4.0](RELEASE-1.4.0.md)** · **[v1.3.1](RELEASE-1.3.1.md)** · **[v1.3.0](RELEASE-1.3.0.md)** · Parlement · Événements (passés, en cours et à venir) · Langues · Théories scientifiques · Équipements
 
 - 👤 **Personne** — biographie, titulaire de fonction, royauté, avec modules (militaire, science, musique, littérature, religion, sport, crime)
+- 🎩 **Politique et dirigeants** — 272 fonctions, statut et durée du mandat, succession, historique électoral ; importe les projets du Wikibox Political & Leadership Emulator
 - 🏛️ **Nation** — pays et États disparus, prédécesseurs/successeurs avec drapeaux
 - 🗳️ **Élection** — candidats, grille parlementaire et référendums
 - 🎗️ **Parti**

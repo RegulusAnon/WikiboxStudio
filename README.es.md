@@ -20,15 +20,16 @@ Sin instalar nada — ábrelo en el navegador:
 
 ## ⬇️ Descargas
 
-- **Windows 1.3.1 (instalador):** [WikiBox-Studio_1.3.1_x64-setup.exe](https://github.com/RegulusAnon/WikiboxStudio/raw/main/desktop/windows/WikiBox-Studio_1.3.1_x64-setup.exe)
-- **Windows 1.3.1 (portátil, sin instalar):** [desktop/windows/portable](https://github.com/RegulusAnon/WikiboxStudio/tree/main/desktop/windows/portable) — mantén juntos `WikiBox-Studio.exe` y `WebView2Loader.dll`
+- **Windows 1.4.0 (instalador):** [WikiBox-Studio_1.4.0_x64-setup.exe](https://github.com/RegulusAnon/WikiboxStudio/raw/main/desktop/windows/WikiBox-Studio_1.4.0_x64-setup.exe)
+- **Windows 1.4.0 (portátil, sin instalar):** [desktop/windows/portable](https://github.com/RegulusAnon/WikiboxStudio/tree/main/desktop/windows/portable) — mantén juntos `WikiBox-Studio.exe` y `WebView2Loader.dll`
 - **Versión sin conexión (cualquier sistema):** [descarga el repositorio en ZIP](https://github.com/RegulusAnon/WikiboxStudio/archive/refs/heads/main.zip), abre `offline/` y haz doble clic en `index.html` (o `offline/<idioma>/index.html`)
 
 ## 🧩 Tipos de ficha
 
-**[v1.3.1](RELEASE-1.3.1.md)** · **[v1.3.0](RELEASE-1.3.0.md)** · Parlamento · Eventos (históricos, en curso y futuros) · Idiomas · Teorías científicas · Equipos
+**[v1.4.0](RELEASE-1.4.0.md)** · **[v1.3.1](RELEASE-1.3.1.md)** · **[v1.3.0](RELEASE-1.3.0.md)** · Parlamento · Eventos (históricos, en curso y futuros) · Idiomas · Teorías científicas · Equipos
 
 - 👤 **Persona** — biografía, cargo público, realeza, con módulos (militar, ciencia, música, literatura, religión, deporte, crimen)
+- 🎩 **Político y liderazgo** — 272 cargos, estado y duración del mandato, sucesión, historial electoral; importa proyectos del Wikibox Political & Leadership Emulator
 - 🏛️ **Nación** — países y Estados desaparecidos, predecesores/sucesores con banderas
 - 🗳️ **Elección** — candidatos, cuadrícula parlamentaria y referendos
 - 🎗️ **Partido**

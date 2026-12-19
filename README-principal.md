@@ -58,7 +58,7 @@ Projeto **Tauri 2** (executável pequeno que usa o WebView2 do próprio Windows)
 
 **Executável pronto** — a pasta `desktop/windows/` já traz o programa compilado:
 
-- `WikiBox-Studio_1.3.1_x64-setup.exe` — instalador (instala para o usuário atual, cria atalho e desinstalador; se o WebView2 faltar, ele é baixado automaticamente);
+- `WikiBox-Studio_1.4.0_x64-setup.exe` — instalador (instala para o usuário atual, cria atalho e desinstalador; se o WebView2 faltar, ele é baixado automaticamente);
 - `portable/WikiBox-Studio.exe` + `portable/WebView2Loader.dll` — versão portátil, sem instalação (mantenha os dois arquivos juntos; requer o WebView2, já presente no Windows 11 e na maioria dos Windows 10).
 
 Os executáveis não têm assinatura digital, então o Windows SmartScreen pode mostrar um aviso na primeira execução (“Mais informações” → “Executar assim mesmo”). As somas SHA-256 estão em `desktop/windows/SHA256SUMS.txt`.

@@ -5,6 +5,7 @@
 | Type | What it is for |
 |---|---|
 | 👤 **Person** | Biographies, public figures and officeholders (automatic age, spouses, offices, awards, signature) |
+| 🎩 **Political & Leadership** | Heads of state, monarchs, ministers, legislators, party, judicial and religious leaders: 272 ready-made offices in 12 categories, status of each term (in office, acting, died in office, in exile…), automatic duration, preceded/succeeded by, free sections, electoral history table and 20 demos. **Import** also opens `.json` projects and backups from the Wikibox Political & Leadership Emulator |
 | 🏛️ **Nation** | Countries, states, territories and proto-states (area, population with automatic density, GDP, HDI, Gini, demographics with charts) |
 | 🗳️ **Election** | Candidate elections (one or two rounds), legislative elections (party table and hemicycle) and referendums |
 | 🎗️ **Party** | Political parties (party colour, ideology, spectrum, political compass, seats, election results) |

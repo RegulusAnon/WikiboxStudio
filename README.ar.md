@@ -22,15 +22,16 @@
 
 ## ⬇️ التنزيل
 
-- **ويندوز 1.3.1 (مثبّت):** [WikiBox-Studio_1.3.1_x64-setup.exe](https://github.com/RegulusAnon/WikiboxStudio/raw/main/desktop/windows/WikiBox-Studio_1.3.1_x64-setup.exe)
-- **ويندوز 1.3.1 (نسخة محمولة دون تثبيت):** [desktop/windows/portable](https://github.com/RegulusAnon/WikiboxStudio/tree/main/desktop/windows/portable) — أبقِ `WikiBox-Studio.exe` و`WebView2Loader.dll` معًا
+- **ويندوز 1.4.0 (مثبّت):** [WikiBox-Studio_1.4.0_x64-setup.exe](https://github.com/RegulusAnon/WikiboxStudio/raw/main/desktop/windows/WikiBox-Studio_1.4.0_x64-setup.exe)
+- **ويندوز 1.4.0 (نسخة محمولة دون تثبيت):** [desktop/windows/portable](https://github.com/RegulusAnon/WikiboxStudio/tree/main/desktop/windows/portable) — أبقِ `WikiBox-Studio.exe` و`WebView2Loader.dll` معًا
 - **النسخة دون اتصال (أي نظام):** [نزّل المستودع بصيغة ZIP](https://github.com/RegulusAnon/WikiboxStudio/archive/refs/heads/main.zip)، وافتح `offline/` وانقر نقرًا مزدوجًا على `index.html` (أو `offline/<اللغة>/index.html`)
 
 ## 🧩 أنواع الصناديق
 
-**[v1.3.1](RELEASE-1.3.1.md)** · **[v1.3.0](RELEASE-1.3.0.md)** · البرلمان · الأحداث التاريخية والجارية والمرتقبة · اللغات · النظريات العلمية · المعدات
+**[v1.4.0](RELEASE-1.4.0.md)** · **[v1.3.1](RELEASE-1.3.1.md)** · **[v1.3.0](RELEASE-1.3.0.md)** · البرلمان · الأحداث التاريخية والجارية والمرتقبة · اللغات · النظريات العلمية · المعدات
 
 - 👤 **شخص** — سيرة، شاغل منصب، ملكية، مع وحدات (عسكرية، علمية، موسيقية، أدبية، دينية، رياضية، جنائية)
+- 🎩 **السياسة والقيادة** — 272 منصبًا، حالة الولاية ومدتها، التعاقب، السجل الانتخابي؛ يستورد مشاريع Wikibox Political & Leadership Emulator
 - 🏛️ **دولة** — دول ودول زائلة، أسلاف وخلفاء بأعلامهم
 - 🗳️ **انتخابات** — مرشحون، شبكة برلمانية واستفتاءات
 - 🎗️ **حزب**

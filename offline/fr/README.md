@@ -5,6 +5,7 @@
 | Type | Usage |
 |---|---|
 | 👤 **Personne** | Biographies, personnalités et titulaires de fonctions (âge automatique, conjoints, fonctions, distinctions, signature) |
+| 🎩 **Politique et dirigeants** | Chefs d’État, monarques, ministres, parlementaires, dirigeants de parti, judiciaires et religieux : 272 fonctions prêtes en 12 catégories, statut de chaque mandat (en fonction, par intérim, mort en fonction, en exil…), durée automatique, prédécesseur/successeur, sections libres, tableau d’historique électoral et 20 exemples. **Importer** ouvre aussi les projets `.json` et sauvegardes du Wikibox Political & Leadership Emulator |
 | 🏛️ **Nation** | Pays, États, territoires et proto-États (superficie, population avec densité automatique, PIB, IDH, Gini, démographie avec graphiques) |
 | 🗳️ **Élection** | Élections à candidats (un ou deux tours), législatives (tableau des partis et hémicycle) et référendums |
 | 🎗️ **Parti** | Partis politiques (couleur du parti, idéologie, échiquier, boussole politique, sièges, résultats électoraux) |

@@ -5,6 +5,7 @@
 | Tipo | Para qué sirve |
 |---|---|
 | 👤 **Persona** | Biografías, figuras públicas y cargos (edad automática, cónyuges, cargos, premios, firma) |
+| 🎩 **Político y liderazgo** | Jefes de Estado, monarcas, ministros, legisladores, líderes de partido, judiciales y religiosos: 272 cargos listos en 12 categorías, estado de cada mandato (en el cargo, interino, murió en el cargo, en el exilio…), duración automática, predecesor/sucesor, secciones libres, tabla de historial electoral y 20 ejemplos. **Importar** también abre proyectos `.json` y copias de seguridad del Wikibox Political & Leadership Emulator |
 | 🏛️ **Nación** | Países, Estados, territorios y protoestados (superficie, población con densidad automática, PIB, IDH, Gini, demografía con gráficos) |
 | 🗳️ **Elección** | Elecciones con candidatos (una o dos vueltas), legislativas (tabla de partidos y hemiciclo) y referéndums |
 | 🎗️ **Partido** | Partidos políticos (color del partido, ideología, espectro, brújula política, escaños, resultados electorales) |

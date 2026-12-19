@@ -44,9 +44,10 @@
     /** aceita um documento, um backup completo ou projetos dos emuladores antigos com o mesmo formato de campos */
     parse(text) {
       const j = JSON.parse(text);
-      const list = Array.isArray(j) ? j : j.backup && Array.isArray(j.docs) ? j.docs : [j];
+      const list = Array.isArray(j) ? j : j.backup && Array.isArray(j.docs) ? j.docs : j.wbxBackup && Array.isArray(j.projects) ? j.projects : [j];
       return list.map((x) => {
         if (!x || typeof x !== 'object') return null;
+        if (x.app === 'wbx-political' && W.polImport && W.types.political) return S.create('political', W.polImport(x, W.lang), x.name || (x.head && x.head.name));
         const type = W.types[x.type] ? x.type : S.guessType(x);
         if (!type) return null;
         return S.create(type, x.data || x, x.title);

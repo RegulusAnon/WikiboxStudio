@@ -5,6 +5,7 @@ O **WikiBox Studio** é um editor visual de *wikiboxes* (caixas de informação 
 | Tipo | Para que serve |
 |---|---|
 | 👤 **Pessoa** | Biografias, figuras públicas e ocupantes de cargos (idade automática, cônjuges, cargos, prêmios, assinatura) |
+| 🎩 **Político & Liderança** | Chefes de Estado, monarcas, ministros, parlamentares, líderes partidários, judiciais e religiosos: 272 cargos prontos em 12 categorias, situação de cada mandato (no cargo, interino, morreu no cargo, no exílio…), duração automática, antecessor/sucessor, seções livres, tabela de histórico eleitoral e 20 exemplos. **Importar** também abre projetos `.json` e backups do Wikibox Political & Leadership Emulator |
 | 🏛️ **Nação** | Países, Estados, territórios e protoestados (área, população com densidade automática, PIB, IDH, Gini, demografia com gráficos) |
 | 🗳️ **Eleição** | Eleições com candidatos (1 ou 2 turnos), eleições parlamentares (tabela de partidos e hemiciclo) e referendos |
 | 🎗️ **Partido** | Partidos políticos (cor do partido, ideologia, espectro, compasso político, cadeiras, resultados eleitorais) |

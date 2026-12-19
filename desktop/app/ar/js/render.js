@@ -23,6 +23,32 @@
 .wbx-military{--tbg:#b0c4de;--hbg:#dcdcdc}
 .wbx-military .wbx-title{font-size:115%}
 .wbx-parliament .wbx-svg{display:block;max-width:100%;height:auto;margin:auto}
+/* político (Wikibox Political & Leadership Emulator): 350px, 13px, cabeçalhos #cedff2 */
+.wbx-political{--w:350px;--fs:13px;--tbg:#cedff2;--hbg:#cedff2;--hfg:#202122}
+.wbx-political .wbx-t{border-spacing:0;padding:0;line-height:1.45}
+.wbx-political .wbx-t th,.wbx-political .wbx-t td{padding:3px 8px}
+.wbx-political .wbx-title{padding:6px 8px!important;line-height:1.3}
+.wbx-political .wbx-title small{display:block;font-size:72%;font-weight:normal}
+.wbx-political .wbx-title div{font-size:72%!important}
+.wbx-political .wbx-lbl{width:38%;padding-inline-end:.6em!important}
+.wbx-political .wbx-img{padding-top:5px!important}
+.wbx-political .wbx-cap{font-size:88%;line-height:1.3}
+.wbx-political .wbx-full{text-align:start!important}
+.wbx-political .wbx-full.wbx-pstack{text-align:center!important;padding-bottom:0!important}
+.wbx-political .wbx-raw{text-align:center!important}
+.wbx-phrow{display:flex;align-items:center;justify-content:center;gap:.6em}
+.wbx-phrow>div{flex:1 1 auto;min-width:0}
+.wbx-phrow small{display:block;font-size:85%;font-weight:normal}
+.wbx-pflag img{max-height:1.8em;width:auto;border:1px solid rgba(0,0,0,.25);vertical-align:middle}
+.wbx-pcrest{max-height:3.4em;max-width:5em;width:auto;flex:0 0 auto}
+.wbx-pdur{font-size:88%;opacity:.85}
+.wbx-psucc{display:flex;justify-content:space-between;gap:.8em;text-align:center}
+.wbx-psucc>div{flex:1 1 0;min-width:0}
+.wbx-psucc small{display:block;font-weight:bold;font-size:85%}
+.wbx-petable{width:100%;border-collapse:collapse}
+.wbx-petable td,.wbx-petable th{border:1px solid var(--bd);font-size:85%;padding:1px 3px;text-align:start;vertical-align:top}
+.wbx-petable th{background:#eaecf0;text-align:center}
+.wbx-political.dark{--tbg:#2c3a4f;--hbg:#2c3a4f;--hfg:#eaecf0}.wbx-political.dark .wbx-petable th{background:#36393d}
 /* conflito (wikiboxmileditor): largura conforme o número de beligerantes */
 .wbx-conflict{--fs:14.08px;--tbg:#c3d6ef;--hbg:#c3d6ef;--hfg:#202122;--w:359px}
 .wbx-conflict.wbx-s3{--w:405px}.wbx-conflict.wbx-s4{--w:451px}
@@ -224,7 +250,7 @@
         case 'full': rows.push(`<tr${fa(it.f)}><td colspan="2" class="wbx-full ${it.cls || ''}">${markup(it.value)}</td></tr>`); break;
         case 'raw': rows.push(`<tr${fa(it.f)}><td colspan="2" class="wbx-full wbx-raw">${it.html}</td></tr>`); break;
         case 'notes': break;
-        case 'office': rows.push(`<tr${fa(it.f)}><th colspan="2" class="wbx-office">${markup(it.text)}${blank(it.sub) ? '' : `<small>${markup(it.sub)}</small>`}</th></tr>`); break;
+        case 'office': rows.push(`<tr${fa(it.f)}><th colspan="2" class="wbx-office">${it.html != null ? it.html : markup(it.text)}${blank(it.sub) || it.html != null ? '' : `<small>${markup(it.sub)}</small>`}</th></tr>`); break;
         case 'subhdr': rows.push(`<tr${fa(it.f)}><td colspan="2" class="wbx-subhdr">${markup(it.text)}</td></tr>`); break;
         case 'after': after.push(`<div${fa(it.f)}>${it.html}</div>`); break;
       }
