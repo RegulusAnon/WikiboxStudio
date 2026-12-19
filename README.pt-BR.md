@@ -20,13 +20,13 @@ Sem instalar nada — abra no navegador:
 
 ## ⬇️ Download
 
-- **Windows 1.2.3 (instalador):** [WikiBox-Studio_1.2.3_x64-setup.exe](https://github.com/RegulusAnon/WikiboxStudio/raw/main/desktop/windows/WikiBox-Studio_1.2.3_x64-setup.exe)
-- **Windows 1.2.3 (portátil, sem instalar):** [desktop/windows/portable](https://github.com/RegulusAnon/WikiboxStudio/tree/main/desktop/windows/portable) — mantenha `WikiBox-Studio.exe` e `WebView2Loader.dll` juntos
+- **Windows 1.3.1 (instalador):** [WikiBox-Studio_1.3.1_x64-setup.exe](https://github.com/RegulusAnon/WikiboxStudio/raw/main/desktop/windows/WikiBox-Studio_1.3.1_x64-setup.exe)
+- **Windows 1.3.1 (portátil, sem instalar):** [desktop/windows/portable](https://github.com/RegulusAnon/WikiboxStudio/tree/main/desktop/windows/portable) — mantenha `WikiBox-Studio.exe` e `WebView2Loader.dll` juntos
 - **Versão offline (qualquer sistema):** [baixe o repositório em ZIP](https://github.com/RegulusAnon/WikiboxStudio/archive/refs/heads/main.zip), abra `offline/` e dê dois cliques em `index.html` (ou `offline/<idioma>/index.html`)
 
 ## 🧩 Tipos de caixa
 
-**[v1.3.0](RELEASE-1.3.0.md)** · Parlamento · Eventos (históricos, em andamento e futuros) · Idiomas · Teorias científicas · Equipamentos
+**[v1.3.1](RELEASE-1.3.1.md)** · **[v1.3.0](RELEASE-1.3.0.md)** · Parlamento · Eventos (históricos, em andamento e futuros) · Idiomas · Teorias científicas · Equipamentos
 
 - 👤 **Pessoa** — biografia, ocupante de cargo, realeza, com módulos (militar, ciência, música, literatura, religião, esporte, crime)
 - 🏛️ **Nação** — países e Estados extintos, antecessores/sucessores com bandeiras

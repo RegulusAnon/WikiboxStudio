@@ -57,7 +57,7 @@
     for (let s = 0; s < cs.length; s += per) {
       const grp = cs.slice(s, s + per); const idx = grp.map((c, j) => s + j);
       const tr = (cells) => cells.join('');
-      html += `<table class="wbx-cand"${grp.length < per && s > 0 ? ` style="width:${Math.round(30 + (70 * grp.length) / per)}%;margin:0 auto"` : ''}><tbody>`;
+      html += '<table class="wbx-cand"><tbody>';
       if (d.show_images !== false) html += `<tr><th></th>${tr(grp.map((c, j) => `<td data-f="candidates.${idx[j]}.image"><img src="${esc(W.imgURL(c.image && c.image.src) || PH())}" alt=""></td>`))}</tr>`;
       html += `<tr class="cbar"><th></th>${tr(grp.map((c) => `<td style="background:${W.safeColor(c.color) || '#a2a9b1'}"></td>`))}</tr>`;
       rows.forEach(([k, fn, , lab]) => {
@@ -153,6 +153,11 @@
     ],
     defaults: {},
     titleOf: (d) => d.name,
+    /** como no emulador original: a caixa alarga com os candidatos por linha */
+    autoWidth(d) {
+      const n = Math.min(Math.max(1, +d.per_row || 3), (d.candidates || []).filter((c) => !blank(c.name)).length);
+      return n <= 1 ? '22em' : (9 + n * 8.8).toFixed(1) + 'em';
+    },
     build(b, d) {
       b.title(d.name, 'name');
       if (d.ongoing) b.above(`''${L('ongoing')}''`, 'ongoing');

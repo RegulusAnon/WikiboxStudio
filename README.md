@@ -20,13 +20,13 @@ No installation — open it in your browser:
 
 ## ⬇️ Download
 
-- **Windows 1.2.3 (installer):** [WikiBox-Studio_1.2.3_x64-setup.exe](https://github.com/RegulusAnon/WikiboxStudio/raw/main/desktop/windows/WikiBox-Studio_1.2.3_x64-setup.exe)
-- **Windows 1.2.3 (portable, no installation):** [desktop/windows/portable](https://github.com/RegulusAnon/WikiboxStudio/tree/main/desktop/windows/portable) — keep `WikiBox-Studio.exe` and `WebView2Loader.dll` together
+- **Windows 1.3.1 (installer):** [WikiBox-Studio_1.3.1_x64-setup.exe](https://github.com/RegulusAnon/WikiboxStudio/raw/main/desktop/windows/WikiBox-Studio_1.3.1_x64-setup.exe)
+- **Windows 1.3.1 (portable, no installation):** [desktop/windows/portable](https://github.com/RegulusAnon/WikiboxStudio/tree/main/desktop/windows/portable) — keep `WikiBox-Studio.exe` and `WebView2Loader.dll` together
 - **Offline version (any system):** [download the repository as ZIP](https://github.com/RegulusAnon/WikiboxStudio/archive/refs/heads/main.zip), open `offline/` and double-click `index.html` (or `offline/<language>/index.html`)
 
 ## 🧩 Box types
 
-**[v1.3.0](RELEASE-1.3.0.md)** · Parliament · Events (historical, ongoing, upcoming) · Languages · Scientific theories · Equipment
+**[v1.3.1](RELEASE-1.3.1.md)** · **[v1.3.0](RELEASE-1.3.0.md)** · Parliament · Events (historical, ongoing, upcoming) · Languages · Scientific theories · Equipment
 
 - 👤 **Person** — biography, officeholder, royalty, with modules (military, science, music, writing, religion, sport, crime)
 - 🏛️ **Nation** — countries and former states, predecessors/successors with flags

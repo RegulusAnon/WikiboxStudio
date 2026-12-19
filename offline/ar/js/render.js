@@ -6,22 +6,36 @@
 
   /* ---------- CSS da caixa (o mesmo na prévia, no PNG e no HTML exportado) ---------- */
   W.BOX_CSS = `
-.wbx{--w:22em;--hbg:#eaecf0;--hfg:#202122;--tbg:transparent;--tfg:#202122;--bg:#f8f9fa;--bd:#a2a9b1;--fg:#202122;--ln:#3366cc;--lw:auto;
- box-sizing:border-box;width:var(--w);max-width:100%;color:var(--fg);font-family:Arial,Helvetica,sans-serif;font-size:14.08px;line-height:1.5}
-.wbx-conflict,.wbx-military{--tbg:#b0c4de;--w:22em}
-.wbx-conflict .wbx-title,.wbx-military .wbx-title{font-size:110%}
-.wbx-nation{--w:23em}
-.wbx-election{--w:25em}
-.wbx-person{--hbg:#e6e6fa}
-.wbx-parliament .wbx-svg{display:block;max-width:100%;height:auto;margin:auto}
+.wbx{--w:22em;--fs:12.32px;--hbg:#eaecf0;--hfg:#202122;--tbg:transparent;--tfg:#202122;--bg:#f8f9fa;--bd:#a2a9b1;--fg:#202122;--ln:#3366cc;--lw:auto;
+ box-sizing:border-box;width:var(--w);max-width:100%;color:var(--fg);font-family:Arial,"Helvetica Neue",Helvetica,"Liberation Sans","Noto Sans","Noto Sans Arabic",sans-serif;font-size:var(--fs);line-height:1.5}
 .wbx.dark{--bg:#202122;--bd:#54595d;--fg:#eaecf0;--ln:#88a3e8;--hbg:#36393d;--hfg:#eaecf0;--tbg:transparent;--tfg:#eaecf0}
 .wbx *{box-sizing:border-box}
 .wbx-t{width:100%;border:1px solid var(--bd);background:var(--bg);border-spacing:3px;padding:.2em;font-size:100%;line-height:1.5em;color:var(--fg);border-collapse:separate;border-radius:var(--rad,0);box-shadow:var(--shadow,none)}
-.wbx-t th,.wbx-t td{vertical-align:top;padding:1px;text-align:start;overflow-wrap:anywhere}
-.wbx-title{font-size:125%;font-weight:bold;text-align:center!important;padding:1px!important;background:var(--tbg);color:var(--tfg);line-height:1.25em}
+.wbx-t th,.wbx-t td{vertical-align:top;padding:.1em .2em;text-align:start;overflow-wrap:break-word}
+.wbx-title{font-size:125%;font-weight:bold;text-align:center!important;padding:.2em .3em .25em!important;background:var(--tbg);color:var(--tfg);line-height:1.25em}
 .wbx-above{font-size:88%;text-align:center!important;font-weight:normal}
-.wbx-hdr{text-align:center!important;background:var(--hbg);color:var(--hfg);font-weight:bold}
-.wbx-lbl{font-weight:bold;width:var(--lw);padding-inline-end:1px!important}
+.wbx-hdr{text-align:center!important;background:var(--hbg);color:var(--hfg);font-weight:bold;padding:.1em .3em!important}
+.wbx-lbl{font-weight:bold;width:var(--lw);padding-inline-end:.65em!important}
+/* famílias de estilo, como nos emuladores originais */
+.wbx-person{--hbg:#e6e6fa}
+.wbx-party{--fs:14.08px}
+.wbx-party .wbx-t{border-spacing:3px}
+.wbx-military{--tbg:#b0c4de;--hbg:#dcdcdc}
+.wbx-military .wbx-title{font-size:115%}
+.wbx-parliament .wbx-svg{display:block;max-width:100%;height:auto;margin:auto}
+/* conflito (wikiboxmileditor): largura conforme o número de beligerantes */
+.wbx-conflict{--fs:14.08px;--tbg:#c3d6ef;--hbg:#c3d6ef;--hfg:#202122;--w:359px}
+.wbx-conflict.wbx-s3{--w:405px}.wbx-conflict.wbx-s4{--w:451px}
+.wbx-conflict .wbx-t{border-spacing:2px}
+.wbx-conflict .wbx-t th,.wbx-conflict .wbx-t td{padding:1px}
+.wbx-conflict .wbx-title,.wbx-conflict .wbx-hdr{font-size:110%;line-height:1.5em;vertical-align:middle;padding:1px!important}
+.wbx-conflict .wbx-lbl{padding-inline-end:1em!important;width:auto}
+.wbx-conflict .wbx-part{background:#dcdcdc;color:#202122;vertical-align:middle}
+.wbx-conflict .wbx-img{border-bottom:1px solid #aaa}
+.wbx-conflict .wbx-full:not(.wbx-raw):not(.wbx-part){border-top:1px dotted #aaa}
+.wbx-conflict .wbx-cols>div{padding:0 1px}
+.wbx-conflict .wbx-cols>div+div{border-inline-start:1px dotted #aaa;padding-inline-start:.25em}
+.wbx-conflict.dark{--tbg:#2c3a4f;--hbg:#2c3a4f;--hfg:#eaecf0}.wbx-conflict.dark .wbx-part{background:#36393d;color:#eaecf0}
 .wbx-sub .wbx-lbl{font-weight:normal;padding-inline-start:.5em!important}
 .wbx-sub .wbx-lbl:before{content:"•\\00a0";font-weight:bold}
 .wbx-img,.wbx-full{text-align:center!important}
@@ -208,7 +222,7 @@
           rows.push(`<tr class="${it.sub ? 'wbx-sub' : ''}"${fa(it.f)}><th scope="row" class="wbx-lbl">${markup(it.label)}</th><td class="wbx-data">${it.html != null ? it.html : markup(it.value, { inline: it.inline })}</td></tr>`);
           break;
         case 'full': rows.push(`<tr${fa(it.f)}><td colspan="2" class="wbx-full ${it.cls || ''}">${markup(it.value)}</td></tr>`); break;
-        case 'raw': rows.push(`<tr${fa(it.f)}><td colspan="2" class="wbx-full">${it.html}</td></tr>`); break;
+        case 'raw': rows.push(`<tr${fa(it.f)}><td colspan="2" class="wbx-full wbx-raw">${it.html}</td></tr>`); break;
         case 'notes': break;
         case 'office': rows.push(`<tr${fa(it.f)}><th colspan="2" class="wbx-office">${markup(it.text)}${blank(it.sub) ? '' : `<small>${markup(it.sub)}</small>`}</th></tr>`); break;
         case 'subhdr': rows.push(`<tr${fa(it.f)}><td colspan="2" class="wbx-subhdr">${markup(it.text)}</td></tr>`); break;
@@ -222,8 +236,12 @@
       if (html) rows.push(`<tr data-f="notes"><td colspan="2" class="wbx-notes">${html}</td></tr>`);
     }
     const dark = s.skin === 'dark' || (!s.skin && opt.dark);
-    const cls = 'wbx wbx-' + doc.type + (dark ? ' dark' : '');
-    return `<div class="${cls}" dir="${W.rtl ? 'rtl' : 'ltr'}" lang="${W.lang}" style="${cssVars(s)}"><table class="wbx-t"><tbody>${rows.join('')}</tbody></table>${after.join('')}</div>`;
+    const ty = W.types[doc.type];
+    // classes extras do tipo (p.ex. número de beligerantes) e largura automática quando o usuário não fixou uma
+    const extra = ty.boxClass ? ' ' + ty.boxClass(doc.data) : '';
+    const autoW = !s.width && ty.autoWidth ? ty.autoWidth(doc.data) : '';
+    const cls = 'wbx wbx-' + doc.type + extra + (dark ? ' dark' : '');
+    return `<div class="${cls}" dir="${W.rtl ? 'rtl' : 'ltr'}" lang="${W.lang}" style="${autoW ? `--w:${autoW};` : ''}${cssVars(s)}"><table class="wbx-t"><tbody>${rows.join('')}</tbody></table>${after.join('')}</div>`;
   };
 
   /** IR → Markdown */

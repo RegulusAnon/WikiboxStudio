@@ -38,7 +38,7 @@
       { id: 'm_aircraft', fields: [F.note('aircraft_hint'), F.list('aircraft', [F.sel('role', AIR.map((k) => [k, 'air.' + k])), F.text('types', { w: '' })], { sum: (it) => it.types })] },
       { id: 'm_insignia', fields: [F.list('insignia', [F.text('label'), F.img('image')], { sum: (it) => it.label })] }
     ],
-    style: { headerBg: '#b0c4de' },
+    style: {},
     defaults: { kind: 'unit' },
     titleOf: (d) => d.name,
     build(b, d) {

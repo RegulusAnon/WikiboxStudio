@@ -5,7 +5,7 @@
   const I = window.WBS_I18N || {};
   const html = document.documentElement;
 
-  W.version = '1.3.0';
+  W.version = '1.3.1';
   W.types = {};
   W.order = ['person', 'nation', 'election', 'party', 'alliance', 'organization', 'company', 'military', 'conflict'];
   W.lang = html.lang || 'en';

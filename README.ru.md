@@ -20,13 +20,13 @@
 
 ## ⬇️ Загрузка
 
-- **Windows 1.2.3 (установщик):** [WikiBox-Studio_1.2.3_x64-setup.exe](https://github.com/RegulusAnon/WikiboxStudio/raw/main/desktop/windows/WikiBox-Studio_1.2.3_x64-setup.exe)
-- **Windows 1.2.3 (портативная версия, без установки):** [desktop/windows/portable](https://github.com/RegulusAnon/WikiboxStudio/tree/main/desktop/windows/portable) — держите `WikiBox-Studio.exe` и `WebView2Loader.dll` в одной папке
+- **Windows 1.3.1 (установщик):** [WikiBox-Studio_1.3.1_x64-setup.exe](https://github.com/RegulusAnon/WikiboxStudio/raw/main/desktop/windows/WikiBox-Studio_1.3.1_x64-setup.exe)
+- **Windows 1.3.1 (портативная версия, без установки):** [desktop/windows/portable](https://github.com/RegulusAnon/WikiboxStudio/tree/main/desktop/windows/portable) — держите `WikiBox-Studio.exe` и `WebView2Loader.dll` в одной папке
 - **Офлайн-версия (любая система):** [скачайте репозиторий в ZIP](https://github.com/RegulusAnon/WikiboxStudio/archive/refs/heads/main.zip), откройте `offline/` и дважды щёлкните `index.html` (или `offline/<язык>/index.html`)
 
 ## 🧩 Типы карточек
 
-**[v1.3.0](RELEASE-1.3.0.md)** · Парламент · События (прошедшие, текущие и предстоящие) · Языки · Научные теории · Техника
+**[v1.3.1](RELEASE-1.3.1.md)** · **[v1.3.0](RELEASE-1.3.0.md)** · Парламент · События (прошедшие, текущие и предстоящие) · Языки · Научные теории · Техника
 
 - 👤 **Персона** — биография, должностное лицо, монарх, с модулями (военная служба, наука, музыка, литература, религия, спорт, криминал)
 - 🏛️ **Государство** — страны и исторические государства, предшественники/преемники с флагами

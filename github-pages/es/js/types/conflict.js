@@ -57,7 +57,9 @@
       { id: 'c_cas', fields: [F.belsec('bel.casualties', { lk: 'c_casualties' })] },
       { id: 'c_more', fields: [F.text('campaign_title'), F.area('campaign_items', { ph: 'ph.lines' }), F.text('campaignbox', { ph: 'ph.campaignbox' })] }
     ],
-    style: { headerBg: '#b0c4de' },
+    style: {},
+    /** largura conforme o número de beligerantes (2: 359 px, 3: 405 px, 4: 451 px) */
+    boxClass: (d) => 'wbx-s' + nSides(d),
     titleOf: (d) => d.conflict,
     /** converte documentos da v1.0–1.2 (lados em texto) para o editor por itens */
     upgrade(d) {
@@ -78,8 +80,9 @@
     build(b, d) {
       // "Parte da …" já escrito pelo usuário não é repetido
       const pre = W.plain(t('c.partof', { x: '' })).trim().toLowerCase().slice(0, 5);
-      const po = blank(d.partof) ? '' : pre && W.plain(d.partof).trim().toLowerCase().startsWith(pre) ? d.partof : t('c.partof', { x: d.partof });
-      b.title(d.conflict, 'conflict', null, po);
+      const po = blank(d.partof) ? '' : /^\s*''/.test(d.partof) || (pre && W.plain(d.partof).trim().toLowerCase().startsWith(pre)) ? d.partof : t('c.partof', { x: d.partof });
+      b.title(d.conflict, 'conflict');
+      if (po) b.add({ k: 'full', value: po, f: 'partof', cls: 'wbx-part' });
       b.img(d.image, 'image');
       b.img(d.map_img, 'map_img');
       b.row(L('date'), d.date, 'date');
