@@ -238,9 +238,9 @@ window.WBS_I18N = {
   'f.short_desc': 'Description courte', 'f.page_skin': 'Habillage de la page', 'f.page_theme': 'Thème de la page', 'f.site': 'Nom du wiki', 'f.site_motto': 'Slogan du wiki', 'f.title_coords': 'Coordonnées du titre', 'f.langs': 'Nombre de langues',
   'f.see_also': 'Voir aussi', 'f.ext_links': 'Liens externes', 'f.navboxes': 'Palettes de navigation', 'f.groups': 'Groupes', 'f.last_edited': 'Dernière modification', 'f.show_toc': 'Afficher le sommaire', 'f.notes_in_box': 'Afficher aussi les notes dans la boîte',
   'o.vector2022': 'Vector 2022', 'o.vector2010': 'Vector classique (2010)', 'o.monobook': 'MonoBook', 'o.skin_auto': 'Automatique (suit la page)',
-  'ph.site': 'par défaut : WikiBox', 'ph.hatnote': 'Une note par ligne. Ex. : Pour les articles homonymes, voir [[X (homonymie)]].', 'ph.lead': 'Séparez les paragraphes par une ligne vide.', 'ph.ext': 'https://… ou [https://site texte]', 'ph.navbox': 'Groupe : [[Élément 1]] · [[Élément 2]]\nAutre groupe : …',
+  'ph.site': 'par défaut : WikiBox Studio', 'ph.hatnote': 'Une note par ligne. Ex. : Pour les articles homonymes, voir [[X (homonymie)]].', 'ph.lead': 'Séparez les paragraphes par une ligne vide.', 'ph.ext': 'https://… ou [https://site texte]', 'ph.navbox': 'Groupe : [[Élément 1]] · [[Élément 2]]\nAutre groupe : …',
 
-  'wp.site': 'WikiBox', 'wp.motto': 'L’encyclopédie libre', 'wp.search': 'Rechercher sur {site}', 'wp.search_btn': 'Rechercher', 'wp.create': 'Créer un compte', 'wp.login': 'Se connecter', 'wp.not_logged': 'Non connecté',
+  'wp.site': 'WikiBox Studio', 'wp.motto': 'Simulateur de l’encyclopédie libre', 'wp.search': 'Rechercher sur {site}', 'wp.search_btn': 'Rechercher', 'wp.create': 'Créer un compte', 'wp.login': 'Se connecter', 'wp.not_logged': 'Non connecté',
   'wp.article': 'Article', 'wp.talk': 'Discussion', 'wp.read': 'Lire', 'wp.edit': 'Modifier', 'wp.history': 'Voir l’historique', 'wp.tools': 'Outils', 'wp.langs': '{n} langues', 'wp.lang_btn': 'Ajouter des langues',
   'wp.contents': 'Sommaire', 'wp.top': '(Début)', 'wp.hide': 'masquer', 'wp.tagline': 'Un article de {site}, l’encyclopédie libre.', 'wp.edit_link': 'modifier', 'wp.coords': 'Coordonnées',
   'wp.see_also': 'Voir aussi', 'wp.references': 'Références', 'wp.external': 'Liens externes',

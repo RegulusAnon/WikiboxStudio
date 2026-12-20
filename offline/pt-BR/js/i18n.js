@@ -254,9 +254,9 @@ window.WBS_I18N = {
   'f.short_desc': 'Descrição curta', 'f.page_skin': 'Skin da página', 'f.page_theme': 'Tema da página', 'f.site': 'Nome da wiki', 'f.site_motto': 'Lema da wiki', 'f.title_coords': 'Coordenadas no título', 'f.langs': 'Nº de idiomas',
   'f.see_also': 'Ver também', 'f.ext_links': 'Ligações externas', 'f.navboxes': 'Caixas de navegação', 'f.groups': 'Grupos', 'f.last_edited': 'Última edição', 'f.show_toc': 'Mostrar sumário', 'f.notes_in_box': 'Mostrar notas também dentro da caixa',
   'o.vector2022': 'Vector 2022', 'o.vector2010': 'Vector clássico (2010)', 'o.monobook': 'MonoBook', 'o.skin_auto': 'Automático (segue a página)',
-  'ph.site': 'padrão: WikiBox', 'ph.hatnote': 'Uma nota por linha. Ex.: Para outros usos, veja [[X (desambiguação)]].', 'ph.lead': 'Parágrafos separados por uma linha em branco.', 'ph.ext': 'https://… ou [https://site texto]', 'ph.navbox': 'Grupo: [[Item 1]] · [[Item 2]] · [[Item 3]]\nOutro grupo: …',
+  'ph.site': 'padrão: WikiBox Studio', 'ph.hatnote': 'Uma nota por linha. Ex.: Para outros usos, veja [[X (desambiguação)]].', 'ph.lead': 'Parágrafos separados por uma linha em branco.', 'ph.ext': 'https://… ou [https://site texto]', 'ph.navbox': 'Grupo: [[Item 1]] · [[Item 2]] · [[Item 3]]\nOutro grupo: …',
 
-  'wp.site': 'WikiBox', 'wp.motto': 'A Enciclopédia Livre', 'wp.search': 'Pesquisar na {site}', 'wp.search_btn': 'Pesquisar', 'wp.create': 'Criar conta', 'wp.login': 'Entrar', 'wp.not_logged': 'Não autenticado',
+  'wp.site': 'WikiBox Studio', 'wp.motto': 'Simulador da Enciclopédia Livre', 'wp.search': 'Pesquisar na {site}', 'wp.search_btn': 'Pesquisar', 'wp.create': 'Criar conta', 'wp.login': 'Entrar', 'wp.not_logged': 'Não autenticado',
   'wp.article': 'Artigo', 'wp.talk': 'Discussão', 'wp.read': 'Ler', 'wp.edit': 'Editar', 'wp.history': 'Ver histórico', 'wp.tools': 'Ferramentas', 'wp.langs': '{n} idiomas', 'wp.lang_btn': 'Adicionar idiomas',
   'wp.contents': 'Conteúdo', 'wp.top': '(Início)', 'wp.hide': 'ocultar', 'wp.tagline': 'Origem: {site}, a enciclopédia livre.', 'wp.edit_link': 'editar', 'wp.coords': 'Coordenadas',
   'wp.see_also': 'Ver também', 'wp.references': 'Referências', 'wp.external': 'Ligações externas',

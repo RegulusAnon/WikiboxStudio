@@ -238,9 +238,9 @@ window.WBS_I18N = {
   'f.short_desc': 'Short description', 'f.page_skin': 'Page skin', 'f.page_theme': 'Page theme', 'f.site': 'Wiki name', 'f.site_motto': 'Wiki tagline', 'f.title_coords': 'Title coordinates', 'f.langs': 'Number of languages',
   'f.see_also': 'See also', 'f.ext_links': 'External links', 'f.navboxes': 'Navigation boxes', 'f.groups': 'Groups', 'f.last_edited': 'Last edited', 'f.show_toc': 'Show table of contents', 'f.notes_in_box': 'Also show notes inside the box',
   'o.vector2022': 'Vector 2022', 'o.vector2010': 'Vector legacy (2010)', 'o.monobook': 'MonoBook', 'o.skin_auto': 'Automatic (follows the page)',
-  'ph.site': 'default: WikiBox', 'ph.hatnote': 'One note per line. E.g. For other uses, see [[X (disambiguation)]].', 'ph.lead': 'Separate paragraphs with a blank line.', 'ph.ext': 'https://… or [https://site text]', 'ph.navbox': 'Group: [[Item 1]] · [[Item 2]] · [[Item 3]]\nAnother group: …',
+  'ph.site': 'default: WikiBox Studio', 'ph.hatnote': 'One note per line. E.g. For other uses, see [[X (disambiguation)]].', 'ph.lead': 'Separate paragraphs with a blank line.', 'ph.ext': 'https://… or [https://site text]', 'ph.navbox': 'Group: [[Item 1]] · [[Item 2]] · [[Item 3]]\nAnother group: …',
 
-  'wp.site': 'WikiBox', 'wp.motto': 'The Free Encyclopedia', 'wp.search': 'Search {site}', 'wp.search_btn': 'Search', 'wp.create': 'Create account', 'wp.login': 'Log in', 'wp.not_logged': 'Not logged in',
+  'wp.site': 'WikiBox Studio', 'wp.motto': 'The Free Encyclopedia simulator', 'wp.search': 'Search {site}', 'wp.search_btn': 'Search', 'wp.create': 'Create account', 'wp.login': 'Log in', 'wp.not_logged': 'Not logged in',
   'wp.article': 'Article', 'wp.talk': 'Talk', 'wp.read': 'Read', 'wp.edit': 'Edit', 'wp.history': 'View history', 'wp.tools': 'Tools', 'wp.langs': '{n} languages', 'wp.lang_btn': 'Add languages',
   'wp.contents': 'Contents', 'wp.top': '(Top)', 'wp.hide': 'hide', 'wp.tagline': 'From {site}, the free encyclopedia', 'wp.edit_link': 'edit', 'wp.coords': 'Coordinates',
   'wp.see_also': 'See also', 'wp.references': 'References', 'wp.external': 'External links',

@@ -239,9 +239,9 @@ window.WBS_I18N = {
   'f.short_desc': 'وصف مختصر', 'f.page_skin': 'واجهة الصفحة', 'f.page_theme': 'سمة الصفحة', 'f.site': 'اسم الويكي', 'f.site_motto': 'شعار الويكي', 'f.title_coords': 'الإحداثيات في العنوان', 'f.langs': 'عدد اللغات',
   'f.see_also': 'انظر أيضًا', 'f.ext_links': 'وصلات خارجية', 'f.navboxes': 'قوالب التصفح', 'f.groups': 'المجموعات', 'f.last_edited': 'آخر تعديل', 'f.show_toc': 'إظهار المحتويات', 'f.notes_in_box': 'إظهار الحواشي داخل الصندوق أيضًا',
   'o.vector2022': 'Vector 2022', 'o.vector2010': 'Vector الكلاسيكي (2010)', 'o.monobook': 'MonoBook', 'o.skin_auto': 'تلقائي (يتبع الصفحة)',
-  'ph.site': 'الافتراضي: WikiBox', 'ph.hatnote': 'ملاحظة في كل سطر. مثل: لمعانٍ أخرى، انظر [[X (توضيح)]].', 'ph.lead': 'افصل الفقرات بسطر فارغ.', 'ph.ext': 'https://… أو [https://site نص]', 'ph.navbox': 'مجموعة: [[عنصر 1]] · [[عنصر 2]]\nمجموعة أخرى: …',
+  'ph.site': 'الافتراضي: WikiBox Studio', 'ph.hatnote': 'ملاحظة في كل سطر. مثل: لمعانٍ أخرى، انظر [[X (توضيح)]].', 'ph.lead': 'افصل الفقرات بسطر فارغ.', 'ph.ext': 'https://… أو [https://site نص]', 'ph.navbox': 'مجموعة: [[عنصر 1]] · [[عنصر 2]]\nمجموعة أخرى: …',
 
-  'wp.site': 'WikiBox', 'wp.motto': 'الموسوعة الحرة', 'wp.search': 'ابحث في {site}', 'wp.search_btn': 'بحث', 'wp.create': 'إنشاء حساب', 'wp.login': 'دخول', 'wp.not_logged': 'غير مسجل الدخول',
+  'wp.site': 'WikiBox Studio', 'wp.motto': 'محاكي الموسوعة الحرة', 'wp.search': 'ابحث في {site}', 'wp.search_btn': 'بحث', 'wp.create': 'إنشاء حساب', 'wp.login': 'دخول', 'wp.not_logged': 'غير مسجل الدخول',
   'wp.article': 'مقالة', 'wp.talk': 'نقاش', 'wp.read': 'اقرأ', 'wp.edit': 'عدّل', 'wp.history': 'تاريخ', 'wp.tools': 'أدوات', 'wp.langs': (v) => { const n = +v.n; return n === 1 ? 'لغة واحدة' : n === 2 ? 'لغتان' : n >= 3 && n <= 10 ? n + ' لغات' : n + ' لغة'; }, 'wp.lang_btn': 'إضافة لغات',
   'wp.contents': 'المحتويات', 'wp.top': '(أعلى)', 'wp.hide': 'إخفاء', 'wp.tagline': 'من {site}، الموسوعة الحرة', 'wp.edit_link': 'عدل', 'wp.coords': 'الإحداثيات',
   'wp.see_also': 'انظر أيضًا', 'wp.references': 'المراجع', 'wp.external': 'وصلات خارجية',
